@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "setup:stripe": "node scripts/setup-stripe.mjs",
+    "stripe:listen": "node scripts/stripe-listen.mjs",
+    "stripe:login": "stripe login"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",

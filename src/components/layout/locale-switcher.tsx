@@ -15,8 +15,17 @@ export function LocaleSwitcher() {
   const router = useRouter();
   const pathname = usePathname();
 
-  function switchLocale(nextLocale: Locale) {
+  async function switchLocale(nextLocale: Locale) {
+    if (nextLocale === locale) return;
+
+    await fetch("/api/locale-preference", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ locale: nextLocale }),
+    });
+
     router.replace(pathname, { locale: nextLocale });
+    router.refresh();
   }
 
   return (
@@ -25,7 +34,7 @@ export function LocaleSwitcher() {
         <button
           key={loc}
           type="button"
-          onClick={() => switchLocale(loc)}
+          onClick={() => void switchLocale(loc)}
           className={cn(
             "rounded-full px-3 py-1 text-xs font-medium transition-all duration-300 ease-out",
             locale === loc

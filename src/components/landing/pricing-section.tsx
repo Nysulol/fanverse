@@ -4,7 +4,8 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Check, ChevronDown, Lock, Sparkles, X } from "lucide-react";
+import { useCheckout } from "@/hooks/use-checkout";
+import { Check, ChevronDown, Loader2, Lock, Sparkles, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const PLANS = ["free", "premium", "pro"] as const;
@@ -87,10 +88,18 @@ const PLAN_FEATURES: Record<Plan, { included: string[]; locked: string[] }> = {
 
 export function PricingSection() {
   const t = useTranslations("pricing");
+  const { startCheckout, loading } = useCheckout();
   const [expanded, setExpanded] = useState<Plan | null>(null);
+  const [loadingPlan, setLoadingPlan] = useState<Plan | null>(null);
 
   function togglePlan(plan: Plan) {
     setExpanded((current) => (current === plan ? null : plan));
+  }
+
+  async function handleCta(plan: Plan) {
+    setLoadingPlan(plan);
+    await startCheckout(plan);
+    setLoadingPlan(null);
   }
 
   return (
@@ -249,8 +258,15 @@ export function PricingSection() {
                             : ""
                       )}
                       variant={plan === "free" ? "outline" : "default"}
-                      onClick={(e) => e.stopPropagation()}
+                      disabled={loading && loadingPlan === plan}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        void handleCta(plan);
+                      }}
                     >
+                      {(loading && loadingPlan === plan) && (
+                        <Loader2 className="animate-spin" />
+                      )}
                       {t(`${plan}.cta`)}
                     </Button>
                   </CardContent>

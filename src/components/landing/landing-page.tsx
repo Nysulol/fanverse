@@ -4,6 +4,8 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
+import { Suspense } from "react";
+import { CheckoutBanner } from "@/components/landing/checkout-banner";
 import { PricingSection } from "@/components/landing/pricing-section";
 import {
   Card,
@@ -153,6 +155,12 @@ export function LandingPage() {
           })}
         </div>
       </section>
+
+      <Suspense>
+        <div className="mx-auto max-w-5xl px-6">
+          <CheckoutBanner />
+        </div>
+      </Suspense>
 
       <PricingSection />
     </>

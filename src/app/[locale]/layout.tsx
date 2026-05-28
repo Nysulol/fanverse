@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import { LanguageGateWrapper } from "@/components/landing/language-gate-wrapper";
 import "../globals.css";
 
 const syne = Syne({
@@ -58,6 +59,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         className={`${syne.variable} ${dmSans.variable} min-h-screen bg-background font-sans antialiased`}
       >
         <NextIntlClientProvider messages={messages}>
+          <LanguageGateWrapper locale={locale as "en" | "fr"} />
           <div className="relative flex min-h-screen flex-col overflow-x-hidden">
             <div className="pointer-events-none fixed inset-0 overflow-hidden">
               <div className="absolute -left-32 top-0 h-[520px] w-[520px] rounded-full bg-brand-purple/15 blur-[100px]" />

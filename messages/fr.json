@@ -5,10 +5,14 @@
   },
   "nav": {
     "photocards": "Photocards",
+    "collection": "Collection",
+    "wishlist": "Wishlist",
     "streaming": "Streaming",
     "concerts": "Concerts",
     "calendar": "Agenda",
+    "dashboard": "Dashboard",
     "pricing": "Tarifs",
+    "settings": "Profil",
     "login": "Connexion",
     "signup": "Commencer"
   },
@@ -45,6 +49,37 @@
     "fanDashboard": {
       "title": "Fan Dashboard",
       "description": "Stats, badges, feed activité, digest hebdo."
+    },
+    "common": {
+      "comingSoon": "Bientôt disponible",
+      "backHome": "← Retour à l'accueil",
+      "phase2": "Semaine 2",
+      "phase3": "Semaine 3"
+    },
+    "streaming": {
+      "badge": "Stream Command",
+      "title": "Guide streaming",
+      "description": "Objectifs charts, timezone squads et checklists streaming — tout au même endroit."
+    },
+    "calendar": {
+      "badge": "Fandom Calendar",
+      "title": "Agenda fandom",
+      "description": "Comebacks, anniversaires, music shows — dans ton fuseau horaire."
+    },
+    "concerts": {
+      "badge": "Concert Intel",
+      "title": "Concert intel",
+      "description": "Alertes billets, dates de tournée et guides venues."
+    },
+    "dashboard": {
+      "badge": "Fan Dashboard",
+      "title": "Ton fan dashboard",
+      "description": "Stats, badges, feed activité et digest hebdo."
+    },
+    "projects": {
+      "badge": "Project Studio",
+      "title": "Fan projects",
+      "description": "Organise des fan projects avec crowdfunding transparent."
     }
   },
   "pricing": {
@@ -102,5 +137,100 @@
   "footer": {
     "tagline": "Construit par des fans, pour des fans.",
     "copyright": "© {year} FanVerse"
+  },
+  "auth": {
+    "loginTitle": "Bon retour",
+    "loginSubtitle": "Connecte-toi pour gérer ta collection et ton abonnement.",
+    "signupTitle": "Rejoins FanVerse",
+    "signupSubtitle": "Crée ton compte gratuit en quelques secondes.",
+    "email": "Email",
+    "password": "Mot de passe",
+    "loginCta": "Se connecter",
+    "signupCta": "Créer un compte",
+    "checkEmail": "Vérifie ton email pour confirmer ton compte.",
+    "errorGeneric": "Une erreur est survenue. Réessaie.",
+    "noAccount": "Pas de compte ?",
+    "hasAccount": "Déjà un compte ?",
+    "switchSignup": "S'inscrire",
+    "switchLogin": "Se connecter",
+    "backHome": "← Retour à l'accueil",
+    "continueWithGoogle": "Continuer avec Google",
+    "orContinueWith": "ou",
+    "errorOAuth": "Connexion Google échouée. Réessaie ou utilise ton email."
+  },
+  "checkout": {
+    "success": "Bienvenue sur FanVerse Premium ! Ton abonnement est actif.",
+    "cancel": "Paiement annulé. Aucun prélèvement effectué."
+  },
+  "photocards": {
+    "hubBadge": "Photocard Hub",
+    "catalogTitle": "Catalogue photocards",
+    "catalogSubtitle": "Parcours les photocards officielles, suis les prix marché et construis ta collection.",
+    "collectionTitle": "Ma collection",
+    "collectionSubtitle": "Toutes tes cartes — avec la valeur marché en temps réel en Premium.",
+    "viewCollection": "Ma collection",
+    "browseCatalog": "Parcourir le catalogue",
+    "searchPlaceholder": "Rechercher par membre, album ou groupe…",
+    "allGroups": "Tous les groupes",
+    "noResults": "Aucune photocard ne correspond à tes filtres.",
+    "addToCollection": "Ajouter à la collection",
+    "addToWishlist": "Ajouter à la wishlist",
+    "removeWishlist": "Retirer de la wishlist",
+    "remove": "Retirer",
+    "priceLocked": "Premium pour débloquer",
+    "priceHidden": "Prix masqué",
+    "unlockPrices": "Passer Premium pour voir les prix",
+    "condition": "État",
+    "collectionProgress": "{count} / {limit} cartes dans ta collection",
+    "collectionProgressUnlimited": "{count} cartes dans ta collection (illimité)",
+    "limitReached": "Limite de collection atteinte ({limit} cartes). Passe Premium pour l'illimité.",
+    "errorGeneric": "Une erreur est survenue. Réessaie.",
+    "emptyCollection": "Ta collection est vide. Commence par ajouter des photocards depuis le catalogue.",
+    "statsCards": "Cartes possédées",
+    "statsValue": "Valeur portfolio",
+    "statsTier": "Plan",
+    "tierFree": "Gratuit",
+    "tierPremium": "Premium",
+    "tierPro": "Pro"
+  },
+  "notFound": {
+    "description": "Cette page n'existe pas ou a été déplacée.",
+    "backHome": "Retour à l'accueil"
+  },
+  "wishlist": {
+    "badge": "Photocard Hub",
+    "title": "Ma wishlist",
+    "subtitle": "Les cartes que tu cherches — avec alertes baisse de prix en Premium.",
+    "browseCatalog": "Parcourir le catalogue",
+    "itemCount": "{count, plural, =0 {Aucun article} one {# article} other {# articles}}",
+    "empty": "Ta wishlist est vide. Ajoute des cartes depuis le catalogue avec le cœur.",
+    "maxPrice": "Prix cible",
+    "priceTargetMet": "En dessous ou égal à ton prix cible",
+    "alertsOn": "Alertes activées",
+    "alertsOff": "Alertes désactivées",
+    "alertsPremium": "Premium requis pour les alertes prix"
+  },
+  "settings": {
+    "badge": "Compte",
+    "title": "Paramètres du profil",
+    "subtitle": "Personnalise ton nom et partage ta collection avec un lien public.",
+    "displayName": "Nom affiché",
+    "displayNamePlaceholder": "Ton pseudo fan",
+    "username": "Nom d'utilisateur",
+    "usernamePlaceholder": "pseudo_optionnel",
+    "publicSlug": "URL du profil public",
+    "publicSlugPlaceholder": "ma-collection-kpop",
+    "publicSlugHint": "3–30 caractères, minuscules, chiffres et tirets. Laisse vide pour désactiver.",
+    "save": "Enregistrer",
+    "saved": "Profil mis à jour.",
+    "errorGeneric": "Une erreur est survenue. Réessaie.",
+    "errorInvalidSlug": "Format d'URL invalide.",
+    "errorSlugTaken": "Cette URL est déjà prise.",
+    "errorUsernameTaken": "Ce nom d'utilisateur est déjà pris."
+  },
+  "publicProfile": {
+    "badge": "Collection publique",
+    "statsCards": "Photocards",
+    "emptyCollection": "Cette collection est vide."
   }
 }
