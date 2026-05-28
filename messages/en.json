@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "title": "FanVerse — The all-in-one app for Kpop fans",
+    "description": "Track photocards, stream smarter, get concert alerts. One app for everything."
+  },
+  "nav": {
+    "photocards": "Photocards",
+    "streaming": "Streaming",
+    "concerts": "Concerts",
+    "calendar": "Calendar",
+    "pricing": "Pricing",
+    "login": "Log in",
+    "signup": "Get started"
+  },
+  "hero": {
+    "badge": "Launching June 2026",
+    "title": "The all-in-one app",
+    "titleHighlight": "every Kpop fan needs",
+    "subtitle": "Stop juggling 10 tabs. Track your collection, stream smarter, get concert alerts — all in one place.",
+    "ctaPrimary": "Start free",
+    "ctaSecondary": "See pricing"
+  },
+  "modules": {
+    "title": "6 modules. One subscription.",
+    "photocardHub": {
+      "title": "Photocard Hub",
+      "description": "Collection tracker + real-time market prices + public profile."
+    },
+    "streamCommand": {
+      "title": "Stream Command",
+      "description": "Streaming guide + Chart Impact Calculator + Timezone Squads."
+    },
+    "concertIntel": {
+      "title": "Concert Intel",
+      "description": "Ticket alerts + tour calendar + venue guides."
+    },
+    "fandomCalendar": {
+      "title": "Fandom Calendar",
+      "description": "Comebacks, birthdays, music shows — in your timezone."
+    },
+    "projectStudio": {
+      "title": "Project Studio",
+      "description": "Fan project fundraising with full transparency."
+    },
+    "fanDashboard": {
+      "title": "Fan Dashboard",
+      "description": "Stats, badges, activity feed, weekly digest."
+    }
+  },
+  "pricing": {
+    "title": "Simple pricing",
+    "tapToExpand": "Tap a plan to see everything included — and what you're missing.",
+    "expand": "Click to see all features",
+    "collapse": "Click to collapse",
+    "included": "Included",
+    "notIncluded": "Not included",
+    "popular": "Most popular",
+    "fomoFree": "Fans on Premium track market prices in real time. You're leaving money on the table.",
+    "fomoPremium": "Pro fans organize projects with zero fees and get priority support in under 4 hours.",
+    "proBadge": "Everything unlocked. No limits. No FOMO.",
+    "features": {
+      "collection150": "Collection up to 150 photocards",
+      "collectionUnlimited": "Unlimited photocard collection",
+      "publicProfile": "Shareable public profile",
+      "fandomCalendar": "Fandom Calendar (comebacks & events)",
+      "streamingGuideBasic": "Basic streaming guide",
+      "streamingGuideFull": "Full streaming guide + chart goals",
+      "tourCalendar": "Tour & concert calendar",
+      "marketPrices": "Real-time market prices (every 6h)",
+      "portfolioValuation": "Portfolio valuation tracker",
+      "wishlistAlerts": "Wishlist price drop alerts",
+      "chartImpact": "Chart Impact Calculator",
+      "timezoneSquads": "Timezone Squads for streaming",
+      "fanProjectFundraising": "Fan project fundraising",
+      "ticketAlertsPriority": "Priority ticket alerts",
+      "discordSupport24h": "Discord support under 24h",
+      "multiCollections": "Multi-group collections",
+      "fanProjectOrganizerFree": "Organize fan projects — zero fees",
+      "advancedAnalytics": "Advanced collection analytics",
+      "support4h": "Guaranteed support under 4h",
+      "roadmapVote": "Vote on product roadmap"
+    },
+    "free": {
+      "name": "Free",
+      "price": "$0",
+      "period": "/month",
+      "cta": "Start free"
+    },
+    "premium": {
+      "name": "Fan Premium",
+      "price": "$14.99",
+      "period": "/month",
+      "cta": "Upgrade to Premium"
+    },
+    "pro": {
+      "name": "Fan Pro",
+      "price": "$24.99",
+      "period": "/month",
+      "cta": "Go Pro"
+    }
+  },
+  "footer": {
+    "tagline": "Built by fans, for fans.",
+    "copyright": "© {year} FanVerse"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "title": "FanVerse — L'app Kpop tout-en-un",
+    "description": "Suivi photocards, streaming, alertes concerts. Une seule app pour tout gérer."
+  },
+  "nav": {
+    "photocards": "Photocards",
+    "streaming": "Streaming",
+    "concerts": "Concerts",
+    "calendar": "Agenda",
+    "pricing": "Tarifs",
+    "login": "Connexion",
+    "signup": "Commencer"
+  },
+  "hero": {
+    "badge": "Lancement juin 2026",
+    "title": "L'app Kpop",
+    "titleHighlight": "qu'on attendait en France",
+    "subtitle": "Fini les 10 onglets ouverts. Collection, streaming, alertes concerts — tout au même endroit.",
+    "ctaPrimary": "Commencer gratuit",
+    "ctaSecondary": "Voir les tarifs"
+  },
+  "modules": {
+    "title": "6 modules. Un abonnement.",
+    "photocardHub": {
+      "title": "Photocard Hub",
+      "description": "Tracker collection + prix marché temps réel + profil public."
+    },
+    "streamCommand": {
+      "title": "Stream Command",
+      "description": "Guide streaming + Chart Impact + Timezone Squads."
+    },
+    "concertIntel": {
+      "title": "Concert Intel",
+      "description": "Alertes billets + calendrier tournées + guides venues."
+    },
+    "fandomCalendar": {
+      "title": "Fandom Calendar",
+      "description": "Comebacks, anniversaires, music shows — fuseau local."
+    },
+    "projectStudio": {
+      "title": "Project Studio",
+      "description": "Fan projects avec crowdfunding transparent."
+    },
+    "fanDashboard": {
+      "title": "Fan Dashboard",
+      "description": "Stats, badges, feed activité, digest hebdo."
+    }
+  },
+  "pricing": {
+    "title": "Tarifs simples",
+    "tapToExpand": "Clique sur un plan pour voir tout ce qui est inclus — et ce qui te manque.",
+    "expand": "Clique pour voir toutes les features",
+    "collapse": "Clique pour replier",
+    "included": "Inclus",
+    "notIncluded": "Non inclus",
+    "popular": "Le plus populaire",
+    "fomoFree": "Les fans Premium suivent les prix marché en temps réel. Tu laisses de l'argent sur la table.",
+    "fomoPremium": "Les fans Pro organisent des projects sans frais et ont un support prioritaire en moins de 4h.",
+    "proBadge": "Tout débloqué. Aucune limite. Zero FOMO.",
+    "features": {
+      "collection150": "Collection jusqu'à 150 photocards",
+      "collectionUnlimited": "Collection photocards illimitée",
+      "publicProfile": "Profil public partageable",
+      "fandomCalendar": "Fandom Calendar (comebacks & events)",
+      "streamingGuideBasic": "Guide streaming basique",
+      "streamingGuideFull": "Guide streaming complet + objectifs charts",
+      "tourCalendar": "Calendrier tournées & concerts",
+      "marketPrices": "Prix marché temps réel (toutes les 6h)",
+      "portfolioValuation": "Valorisation de ta collection",
+      "wishlistAlerts": "Alertes baisse de prix wishlist",
+      "chartImpact": "Chart Impact Calculator",
+      "timezoneSquads": "Timezone Squads pour le streaming",
+      "fanProjectFundraising": "Financement fan projects",
+      "ticketAlertsPriority": "Alertes billets prioritaires",
+      "discordSupport24h": "Support Discord sous 24h",
+      "multiCollections": "Collections multi-groupes",
+      "fanProjectOrganizerFree": "Organiser des fan projects — zéro frais",
+      "advancedAnalytics": "Analytics collection avancés",
+      "support4h": "Support garanti sous 4h",
+      "roadmapVote": "Vote sur la roadmap produit"
+    },
+    "free": {
+      "name": "Gratuit",
+      "price": "0 €",
+      "period": "/mois",
+      "cta": "Commencer gratuit"
+    },
+    "premium": {
+      "name": "Fan Premium",
+      "price": "12,99 €",
+      "period": "/mois",
+      "cta": "Passer Premium"
+    },
+    "pro": {
+      "name": "Fan Pro",
+      "price": "21,99 €",
+      "period": "/mois",
+      "cta": "Passer Pro"
+    }
+  },
+  "footer": {
+    "tagline": "Construit par des fans, pour des fans.",
+    "copyright": "© {year} FanVerse"
+  }
+}
